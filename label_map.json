@@ -1,0 +1,397 @@
+{
+  "classes": [
+    {
+      "class_id": 0,
+      "class_code": "aw_gv",
+      "class_name": "adjustable_wrench__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 1,
+      "class_code": "aw_hd",
+      "class_name": "adjustable_wrench__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 2,
+      "class_code": "aw_pu",
+      "class_name": "adjustable_wrench__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 3,
+      "class_code": "aw_sw",
+      "class_name": "adjustable_wrench__screwing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 4,
+      "class_code": "aw_un",
+      "class_name": "adjustable_wrench__unscrewing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 5,
+      "class_code": "bl_gv",
+      "class_name": "block__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 6,
+      "class_code": "bl_hd",
+      "class_name": "block__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 7,
+      "class_code": "bl_pu",
+      "class_name": "block__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 8,
+      "class_code": "bx_gv",
+      "class_name": "box__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 9,
+      "class_code": "bx_hd",
+      "class_name": "box__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 10,
+      "class_code": "bx_pu",
+      "class_name": "box__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 11,
+      "class_code": "es_gv",
+      "class_name": "electric_screwdriver__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 12,
+      "class_code": "es_hd",
+      "class_name": "electric_screwdriver__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 13,
+      "class_code": "es_pu",
+      "class_name": "electric_screwdriver__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 14,
+      "class_code": "es_sw",
+      "class_name": "electric_screwdriver__screwing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 15,
+      "class_code": "es_un",
+      "class_name": "electric_screwdriver__unscrewing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 16,
+      "class_code": "gg_gv",
+      "class_name": "hot_glue_gun__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 17,
+      "class_code": "gg_hd",
+      "class_name": "hot_glue_gun__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 18,
+      "class_code": "gg_pu",
+      "class_name": "hot_glue_gun__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 19,
+      "class_code": "gg_us",
+      "class_name": "hot_glue_gun__using",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 20,
+      "class_code": "gs_hc",
+      "class_name": "gesture__hand_closed",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 21,
+      "class_code": "gs_op",
+      "class_name": "gesture__open_palm",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 22,
+      "class_code": "gs_sf",
+      "class_name": "gesture__spread_fingers",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 23,
+      "class_code": "gs_tm",
+      "class_name": "gesture__thumb_to_middle",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 24,
+      "class_code": "gs_tu",
+      "class_name": "gesture__thumbs_up",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 25,
+      "class_code": "gs_wi",
+      "class_name": "gesture__wave_in",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 26,
+      "class_code": "gs_wo",
+      "class_name": "gesture__wave_out",
+      "group": "gestures",
+      "group_id": 1
+    },
+    {
+      "class_id": 27,
+      "class_code": "ha_as",
+      "class_name": "hand__assembling",
+      "group": "generic_movements",
+      "group_id": 0
+    },
+    {
+      "class_id": 28,
+      "class_code": "ha_em",
+      "class_name": "hand__empty",
+      "group": "generic_movements",
+      "group_id": 0
+    },
+    {
+      "class_id": 29,
+      "class_code": "ha_id",
+      "class_name": "hand__idle",
+      "group": "generic_movements",
+      "group_id": 0
+    },
+    {
+      "class_id": 30,
+      "class_code": "hg_gv",
+      "class_name": "heat_gun__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 31,
+      "class_code": "hg_hd",
+      "class_name": "heat_gun__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 32,
+      "class_code": "hg_pu",
+      "class_name": "heat_gun__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 33,
+      "class_code": "hg_us",
+      "class_name": "heat_gun__using",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 34,
+      "class_code": "nu_00",
+      "class_name": "libras_number_0",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 35,
+      "class_code": "nu_01",
+      "class_name": "libras_number_1",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 36,
+      "class_code": "nu_02",
+      "class_name": "libras_number_2",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 37,
+      "class_code": "nu_03",
+      "class_name": "libras_number_3",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 38,
+      "class_code": "nu_04",
+      "class_name": "libras_number_4",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 39,
+      "class_code": "nu_05",
+      "class_name": "libras_number_5",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 40,
+      "class_code": "nu_06",
+      "class_name": "libras_number_6",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 41,
+      "class_code": "nu_07",
+      "class_name": "libras_number_7",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 42,
+      "class_code": "nu_08",
+      "class_name": "libras_number_8",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 43,
+      "class_code": "nu_09",
+      "class_name": "libras_number_9",
+      "group": "numbers",
+      "group_id": 2
+    },
+    {
+      "class_id": 44,
+      "class_code": "pl_gv",
+      "class_name": "planke__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 45,
+      "class_code": "pl_hd",
+      "class_name": "planke__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 46,
+      "class_code": "pl_pu",
+      "class_name": "planke__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 47,
+      "class_code": "ps_gv",
+      "class_name": "phillips_screwdriver__give",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 48,
+      "class_code": "ps_hd",
+      "class_name": "phillips_screwdriver__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 49,
+      "class_code": "ps_pu",
+      "class_name": "phillips_screwdriver__pick_up",
+      "group": "object_interaction",
+      "group_id": 3
+    },
+    {
+      "class_id": 50,
+      "class_code": "ps_sw",
+      "class_name": "phillips_screwdriver__screwing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 51,
+      "class_code": "ps_un",
+      "class_name": "phillips_screwdriver__unscrewing",
+      "group": "tool_manipulation",
+      "group_id": 4
+    },
+    {
+      "class_id": 52,
+      "class_code": "sc_hd",
+      "class_name": "screw__hold",
+      "group": "object_interaction",
+      "group_id": 3
+    }
+  ],
+  "groups": [
+    {
+      "group_id": 0,
+      "group": "generic_movements"
+    },
+    {
+      "group_id": 1,
+      "group": "gestures"
+    },
+    {
+      "group_id": 2,
+      "group": "numbers"
+    },
+    {
+      "group_id": 3,
+      "group": "object_interaction"
+    },
+    {
+      "group_id": 4,
+      "group": "tool_manipulation"
+    }
+  ]
+}

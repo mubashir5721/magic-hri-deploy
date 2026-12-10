@@ -1,0 +1,49 @@
+{
+  "architecture": "cnnlstm",
+  "parameters": 232821,
+  "n_classes": 53,
+  "input_shape": [
+    150,
+    18
+  ],
+  "train_subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "validation_subject": 11,
+  "best_epoch": 11,
+  "train_time_s": 391.2,
+  "seed": 42,
+  "validation_participant_trial_metrics": {
+    "window_accuracy": 0.3219,
+    "window_macro_f1": 0.3085,
+    "window_group5_accuracy": 0.7232,
+    "trial_accuracy": 0.3962,
+    "trial_balanced_accuracy": 0.3962,
+    "trial_macro_f1": 0.3409,
+    "trial_group5_accuracy": 0.8057,
+    "n_test_trials": 530,
+    "n_test_windows": 1286
+  },
+  "loso_estimate": {
+    "source": "notebook Cell 59 output (Colab LOSO study, results_loso/report/table_main.csv)",
+    "method": "CNN-BiLSTM",
+    "setting": "online-feasible (no per-user statistics)",
+    "participants": 11,
+    "seeds": 3,
+    "trial_accuracy_mean": 30.06,
+    "trial_accuracy_sd": 6.98,
+    "trial_macro_f1_mean": 25.12,
+    "trial_macro_f1_sd": 6.78,
+    "trial_group5_accuracy_mean": 69.9
+  },
+  "examples_from": "participant 11 (not used for fitting the weights)"
+}
